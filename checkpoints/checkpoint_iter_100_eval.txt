@@ -1,0 +1,6 @@
+Checkpoint: checkpoints/checkpoint_iter_100.pt
+Episodes: 10
+Avg Steps: 1000.0 ¡À 0.0
+Avg Exo Reward: -1062.173 ¡À 17.568
+Avg Human Reward: 612.302 ¡À 5.175
+Termination: {'timeout': 10, 'fall': 0, 'terminated': 0}
